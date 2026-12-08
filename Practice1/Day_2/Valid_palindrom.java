@@ -17,7 +17,7 @@ public class Valid_palindrom {
     //     System.out.println("Given String is " + (isPalindrom ? "Palindrome" : "Not a Palindrome"));
     // }
 
-     boolean checkAlphanumericValue(char ch) {
+    boolean checkAlphanumericValue(char ch) {
         if ((ch >= 65 && ch <= 90) ||
             (ch >= 97 && ch <= 122) ||
             (ch >= 48 && ch <= 57)) {
